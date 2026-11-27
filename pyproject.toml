@@ -1,0 +1,17 @@
+[project]
+name = "mcp-security-demo"
+version = "0.1.0"
+description = "An educational demo of MCP server attack vectors (malicious execution and tool poisoning) and how to defend against them."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Moses Thomas", email = "11mosesthomas11@gmail.com" },
+]
+keywords = ["mcp", "ai-security", "prompt-injection", "tool-poisoning", "education"]
+dependencies = [
+    "mcp>=1.12.2",
+]
+
+[project.urls]
+Homepage = "https://github.com/mosesthomas619/mcp-security-demo"

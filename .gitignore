@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Secrets / local config
+.env
+*.key
+*.pem
+
+# Demo runtime artifacts (may contain host info — never commit)
+demo-logs.txt
+mcp-demo-logs.txt
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
